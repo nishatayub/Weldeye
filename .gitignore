@@ -1,0 +1,15 @@
+# Data and models (download separately)
+data/
+runs/
+models/
+*.pt
+!scripts/*.py
+
+# Python
+__pycache__/
+*.pyc
+.cache/
+
+# IDE
+.vscode/
+.idea/
